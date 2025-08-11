@@ -1,4 +1,6 @@
 # This is a React Tutorial I am doing
-The video link is: https://www.youtube.com/watch?v=-L0BSSQBWOI 
+I am following the Next.js guide on learning react before moving onto NextJS + React 
 
-Credits: SuperSimpleDev
+ps: this will be a separate branch to the other one
+
+Credits: [nextjs react guide](https://nextjs.org/learn/react-foundations/what-is-react-and-nextjs)
